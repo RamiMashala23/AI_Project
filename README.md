@@ -26,8 +26,8 @@ The project classifies released Steam games as successful (20,000 owners or more
 | Model | Accuracy | Precision | Recall | F1 | AUC |
 |---|---|---|---|---|---|
 | Logistic Regression | 0.854 | 0.813 | 0.634 | 0.713 | 0.854 |
-| KNN | 0.857 | 0.844 | 0.616 | 0.712 | 0.864 |
-| SVM | 0.858 | 0.865 | 0.598 | 0.707 | 0.847 |
+| KNN | 0.857 | 0.843 | 0.613 | 0.710 | 0.866 |
+| SVM | 0.859 | 0.866 | 0.598 | 0.708 | 0.850 |
 | Decision Tree | 0.859 | 0.841 | 0.626 | 0.718 | 0.872 |
 | Random Forest | 0.863 | 0.864 | 0.620 | 0.722 | 0.879 |
 
